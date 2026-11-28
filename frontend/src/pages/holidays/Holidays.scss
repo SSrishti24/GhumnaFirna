@@ -1,0 +1,236 @@
+
+@use "../../styles/variables" as *;
+
+.holidays-page {
+  padding: 35px 0 60px;
+  background: $bg;
+  min-height: 60vh;
+
+  &__container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__hero {
+    padding: 35px 40px;
+    margin-bottom: 35px;
+    border-radius: 18px;
+    background: linear-gradient(110deg, #eaf3ff, #f4f8ff);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    > div:first-child {
+      max-width: 650px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 3vw, 38px);
+      line-height: 1.2;
+      margin: 10px 0;
+
+      span {
+        color: $primary;
+      }
+    }
+
+    p {
+      max-width: 580px;
+      color: $text-light;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+  }
+
+  &__tag {
+    color: $accent;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+  }
+
+  &__search {
+    width: 310px;
+    min-width: 250px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border: 1px solid $border;
+    border-radius: 10px;
+    background: $white;
+    color: $primary;
+
+    input {
+      width: 100%;
+      min-width: 0;
+      border: none;
+      outline: none;
+      background: transparent;
+      font-size: 13px;
+      color: $text-dark;
+    }
+  }
+
+  &__heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+    h2 {
+      font-size: 25px;
+      margin-bottom: 3px;
+    }
+
+    p {
+      color: $text-light;
+      font-size: 13px;
+    }
+
+    > span {
+      color: $primary;
+      font-size: 13px;
+      font-weight: 600;
+    }
+  }
+
+  &__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+
+    button {
+      padding: 9px 16px;
+      border: 1px solid $border;
+      border-radius: 30px;
+      background: $white;
+      color: $text;
+      font-size: 12px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+
+      &:hover,
+      &.active {
+        background: $primary;
+        border-color: $primary;
+        color: $white;
+      }
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  &__empty {
+    grid-column: 1 / -1;
+    padding: 60px 20px;
+    text-align: center;
+    background: $white;
+    border-radius: 14px;
+
+    h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: $text-light;
+      margin-bottom: 15px;
+    }
+
+    button {
+      padding: 10px 18px;
+      background: $primary;
+      color: $white;
+      border-radius: 7px;
+    }
+  }
+}
+
+.mobile-travel-categories {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .holidays-page {
+    &__hero {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    &__search {
+      width: 100%;
+    }
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .mobile-travel-categories {
+    display: block;
+    padding-top: 16px;
+  }
+
+  .holidays-page {
+    padding: 22px 0 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .holidays-page {
+    &__container {
+      width: 94%;
+    }
+
+    &__hero {
+      padding: 22px 17px;
+      border-radius: 13px;
+      margin-bottom: 25px;
+
+      h1 {
+        font-size: 23px;
+      }
+
+      p {
+        font-size: 12px;
+      }
+    }
+
+    &__heading {
+      h2 {
+        font-size: 19px;
+      }
+
+      p {
+        font-size: 11px;
+      }
+    }
+
+    &__filters {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 8px;
+
+      button {
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+    }
+
+    &__grid {
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 12px;
+    }
+  }
+}

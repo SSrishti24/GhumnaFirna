@@ -21,6 +21,9 @@ import HeritageDetails from "./pages/heritage-details/HeritageDetails";
 import HotelsListing from "./pages/hotels/HotelsListing";
 import HotelDetails from "./pages/hotels/HotelDetails";
 import HotelBooking from "./pages/hotels/HotelBooking";
+import Holidays from "./pages/holidays/Holidays";
+import HolidayDetails from "./pages/holiday-details/HolidayDetails";
+
 import AboutContact from "./pages/about-contact/AboutContact"
 
 
@@ -66,6 +69,8 @@ function App() {
         <Route path="/hotels" element={<HotelsListing />} />
         <Route path="/hotels/:id" element={<HotelDetails />} />
         <Route path="/hotels/:id/booking" element={<HotelBooking />} />
+        <Route path="/holidays" element={<Holidays />} />
+        <Route path="/holidays/:id" element={<HolidayDetails />} />
         <Route path="/about-us" element={<AboutContact />} />
         
     </Routes>
