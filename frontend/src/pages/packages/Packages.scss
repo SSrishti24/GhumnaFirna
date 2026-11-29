@@ -12,14 +12,21 @@
   }
 
   h1 {
+    font-family: $font-secondary;
     font-size: 30px;
     color: $text-dark;
-    margin-bottom: 8px;
+    margin-bottom: 2px;
+    text-align: center;
+    span{
+      color: $package-bg;
+    }
   }
 
   p {
     color: $text-light;
-    margin-bottom: 25px;
+    // margin-bottom: 25px;
+    font-size: 13px;
+    text-align: center;
   }
 
   &__grid {
@@ -50,12 +57,17 @@
     padding: 22px 0;
 
     h1 {
-      font-size: 22px;
+      font-size: 24px;
+    }
+
+    p {
+      color: $text-light;
+      font-size: 12px;
     }
 
     &__grid {
-      grid-template-columns: repeat(1, minmax(0, 1fr));
-      gap: 10px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
     }
   }
 }

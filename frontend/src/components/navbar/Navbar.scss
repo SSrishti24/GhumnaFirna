@@ -31,7 +31,7 @@
     align-items: center;
 
     img {
-      width: 165px;
+      width: 185px;
       height: auto;
       object-fit: contain;
     }
@@ -42,7 +42,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 40px;
+    gap: 60px;
   }
 
   &__link {
@@ -119,7 +119,7 @@
     }
 
     &__logo img {
-      width: 130px;
+      width: 110px;
     }
 
     &__links {
@@ -147,7 +147,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0px 18px;
+      padding: 0px 20px;
     }
 
     // Logo Left
@@ -155,7 +155,8 @@
       justify-self: auto;
 
       img {
-        width: 140px;
+        width: 170px;
+        // height: 50px;
       }
     }
 
@@ -176,7 +177,7 @@
       box-shadow: none;
 
       svg {
-        font-size: 29px;
+        font-size: 32px;
       }
 
       span {
@@ -255,7 +256,7 @@
     }
 
     &__logo img {
-      width: 125px;
+      width: 105px;
     }
   }
 

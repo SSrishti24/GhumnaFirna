@@ -14,7 +14,7 @@ function PopularDarshan() {
       <div className="popular-darshan__container">
 
         <div className="popular-darshan__header">
-          <h2>Popular Darshan Packages</h2>
+          <h2>Popular Darshan <span>Packages</span></h2>
 
           <button
             onClick={() => navigate("/darshan")}
@@ -26,7 +26,7 @@ function PopularDarshan() {
         </div>
 
         <div className="popular-darshan__grid">
-          {darshanData.slice(0, 3).map((item) => (
+          {darshanData.slice(0, 4).map((item) => (
             <DarshanCard
               key={item.id}
               darshan={item}

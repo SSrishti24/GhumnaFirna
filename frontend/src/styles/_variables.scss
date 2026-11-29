@@ -22,7 +22,7 @@ $text-light: #64748B;
 $text-muted: #94A3B8;
 
 // Border & Shadow
-$border: #E2E8F0;
+$border: #d5dae0f7;
 $shadow: 0 4px 15px rgba(15, 23, 42, 0.08);
 $shadow-hover: 0 8px 25px rgba(15, 23, 42, 0.12);
 
@@ -31,6 +31,7 @@ $success: #16A34A;
 $success-bg: #DCFCE7;
 
 $warning: #F59E0B;
+$dark-warning: rgb(234 98 1);
 $warning-bg: #FEF3C7;
 
 $danger: #DC2626;
@@ -41,7 +42,8 @@ $info-bg: #E0F2FE;
 
 // Typography
 $font-primary:  "Plus Jakarta Sans", sans-serif;
-$font-heading:  "inter", sans-serif;
+$font-heading:  "Outfit", sans-serif;
+$font-secondary:  "Roboto Slab", sans-serif;
 
 // Font Sizes
 $fs-xs: 12px;

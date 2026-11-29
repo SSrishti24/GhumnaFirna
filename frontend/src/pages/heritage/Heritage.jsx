@@ -10,6 +10,35 @@ import "./Heritage.scss";
 function Heritage() {
   return (
     <>
+      <title>Heritage Tours & Historical Places in India | GhumnaFirna</title>
+
+      <meta
+        name="description"
+        content="Explore India's historical destinations, heritage sites, forts and palaces with GhumnaFirna. Discover memorable heritage tours and travel packages."
+      />
+
+      <link
+        rel="canonical"
+        href="https://ghumnafirna.com/heritages"
+      />
+
+      <meta
+        property="og:title"
+        content="Heritage Tours in India | GhumnaFirna"
+      />
+
+      <meta
+        property="og:description"
+        content="Discover historical places, heritage destinations and cultural journeys with GhumnaFirna."
+      />
+
+      <meta
+        property="og:url"
+        content="https://ghumnafirna.com/heritages"
+      />
+
+      <meta property="og:type" content="website" />
+      
       <Navbar />
 
       <div className="mobile-travel-categories">
@@ -20,10 +49,10 @@ function Heritage() {
         <div className="heritage-page__container">
 
           <div className="heritage-page__heading">
-            <h1>Explore Heritage Destinations</h1>
+            <h1>Explore Heritage <span>Destinations</span></h1>
             <p>
               Discover India's rich history, royal architecture
-              and timeless cultural heritage.
+              and heritage.
             </p>
           </div>
 

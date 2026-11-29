@@ -5,11 +5,13 @@ import {
   FiPackage,
   FiTruck,
   FiMapPin,
+  FiBriefcase,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 
 import "./Navbar.scss";
-import logo from "../../assets/logo.png";
+import logo from "../../assets/logo2.png";
+
 
 function Navbar() {
   const navLinks = [
@@ -17,7 +19,7 @@ function Navbar() {
     { name: "Packages", path: "/packages", icon: <FiPackage /> },
     { name: "Cabs", path: "/cabs", icon: <FiTruck /> },
     { name: "Darshan", path: "/darshan", icon: <FiMapPin /> },
-    // { name: "Stay", path: "/stay", icon: <FiBriefcase /> },
+    { name: "Hotels", path: "/hotels", icon: <FiBriefcase /> },
   ];
 
   return (
@@ -48,7 +50,7 @@ function Navbar() {
 
   {/* Right: WhatsApp */}
   <a
-    href="https://wa.me/91"
+    href="https://wa.me/918450811911"
     target="_blank"
     rel="noopener noreferrer"
     className="navbar__whatsapp"
