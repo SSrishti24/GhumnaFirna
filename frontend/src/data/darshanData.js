@@ -1,7 +1,7 @@
 
 import ujjain from "../assets/darshan/ujjain.png";
 import omkareshwar from "../assets/darshan/omkareshwar.png";
-import Baglamukhi from "../assets/darshan/Baglamukhi.png";
+import Baglamukhi from "../assets/darshan/baglamukhi.png";
 import Khajrana from "../assets/darshan/Khajrana.png";
 import Kubereshwar from "../assets/darshan/Kubereshwar.png";
 import Sanwaliya from "../assets/darshan/Sanwaliya.png";

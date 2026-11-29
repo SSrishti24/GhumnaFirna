@@ -28,7 +28,7 @@ const services = [
     subtitle: "",
     images: holidayImage,
     className: "trains",
-    path: "/packages",
+    path: "/holidays",
   },
 ];
 
