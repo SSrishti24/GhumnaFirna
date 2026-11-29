@@ -217,9 +217,9 @@ export const packagesData = [
     title: "Mahakal – Omkareshwar – Maheshwar – Mandu",
     duration: "3N / 4D",
     image: p3,
-    price: 5000,
+    price: 5500,
     location: "Madhya Pradesh",
-    stayPlan: "3 Nights (Stay Location to be Confirmed)",
+    stayPlan: "1N Ujjain | 1N Omkareshwar | 1N Maheshwar",
 
     pricing: {
       perPerson: [
@@ -340,7 +340,7 @@ export const packagesData = [
     image: p4,
     price: 4000,
     location: "Madhya Pradesh",
-    stayPlan: "2 Nights (Stay Location to be Confirmed)",
+    stayPlan: "1N Indore | 1N Ujjain ",
 
     pricing: {
       perPerson: [
@@ -446,18 +446,20 @@ export const packagesData = [
     title: "Sanwaliya Seth – Udaipur Tour",
     duration: "2N / 3D",
     image: p5,
-    price: 7999,
+    price: 8000,
     location: "Rajasthan",
-    stayPlan: "2 Nights (Stay Location to be Confirmed)",
+    stayPlan: "1N Udaipur | 1N Sanwaliya Seth",
 
     pricing: {
       perPerson: [
-        { people: 1, price: 7999 },
-        { people: 2, price: 7999 },
-        { people: 3, price: 7999 },
-        { people: 4, price: 7999 },
+        { people: 1, price: 8000 },
+        { people: 2, price: 8000 },
+        { people: 3, price: 8000 },
+        { people: 4, price: 8000 },
+        { people: 5, price: 8000 },
+        { people: 6, price: 8000 },
       ],
-      group: 7999,
+      group: 8000,
     },
 
     overview:

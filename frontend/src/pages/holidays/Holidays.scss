@@ -27,6 +27,7 @@
     }
 
     h1 {
+      font-family: $font-secondary;
       font-size: clamp(28px, 3vw, 38px);
       line-height: 1.2;
       margin: 10px 0;
@@ -230,7 +231,7 @@
 
     &__grid {
       grid-template-columns: repeat(1, minmax(0, 1fr));
-      gap: 12px;
+      gap: 15px;
     }
   }
 }

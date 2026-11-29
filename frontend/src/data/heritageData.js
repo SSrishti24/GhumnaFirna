@@ -15,23 +15,21 @@ export const heritageData = [
     name: "Mandu",
     duration: "1 Night / 2 Days",
     image: mandu,
-    price: 2000,
+    price: 3100,
     location: "Mandu, Madhya Pradesh",
     stayPlan: "1N Mandu",
 
     // Person-wise pricing (per person)
     pricing: {
       perPerson: [
-        { people: 1, price: 10000 },
         { people: 2, price: 6000 },
         { people: 3, price: 5000 },
         { people: 4, price: 4000 },
         { people: 5, price: 3500 },
         { people: 6, price: 3300 },
-        { people: 7, price: 3000 },
       ],
 
-      group: 2800,
+      group: 3100,
     },
 
     description: "Historic forts, palaces and beautiful architecture",
@@ -109,9 +107,21 @@ export const heritageData = [
     name: "Maheshwar",
     duration: "1 Night / 2 Days",
     image: maheshwar,
-    price: 2333,
+    price: 3100,
     location: "Maheshwar, Madhya Pradesh",
     stayPlan: "1N Maheshwar",
+
+    pricing: {
+      perPerson: [
+        { people: 2, price: 6000 },
+        { people: 3, price: 5000 },
+        { people: 4, price: 4000 },
+        { people: 5, price: 3500 },
+        { people: 6, price: 3300 },
+      ],
+
+      group: 3100,
+    },
 
     description: "Sacred ghats, temples and riverside heritage",
 
@@ -189,9 +199,19 @@ export const heritageData = [
     name: "Chittorgarh",
     duration: "1 Night / 2 Days",
     image: chittorgarh,
-    price: 233,
+    price: 2100,
     location: "Chittorgarh, Rajasthan",
     stayPlan: "1N Chittorgarh",
+
+    pricing: {
+      perPerson: [
+        { people: 4, price: 3000 },
+        { people: 5, price: 2700 },
+        { people: 6, price: 2500 },
+      ],
+
+      group: 2100,
+    },
 
     description: "Majestic fort and stories of Rajput bravery",
 
@@ -269,9 +289,19 @@ export const heritageData = [
     name: "Khajuraho",
     duration: "2 Nights / 3 Days",
     image: khajuraho,
-    price: 7777,
+    price: 4500,
     location: "Khajuraho, Madhya Pradesh",
     stayPlan: "2N Khajuraho",
+
+    pricing: {
+      perPerson: [
+        { people: 4, price: 5300 },
+        { people: 5, price: 5000 },
+        { people: 6, price: 4700 },
+      ],
+
+      group: 4500,
+    },
 
     description: "World-famous temples and intricate stone carvings",
 
@@ -358,9 +388,19 @@ export const heritageData = [
     name: "Gwalior Fort",
     duration: "1 Night / 2 Days",
     image: gwaliorfort,
-    price: 9999,
+    price: 4000,
     location: "Gwalior, Madhya Pradesh",
     stayPlan: "1N Gwalior",
+
+    pricing: {
+      perPerson: [
+        { people: 4, price: 5000 },
+        { people: 5, price: 4500 },
+        { people: 6, price: 4300 },
+      ],
+
+      group: 4000,
+    },
 
     description: "Grand hilltop fort with magnificent architecture",
 
@@ -438,9 +478,19 @@ export const heritageData = [
     name: "Orchha Fort & Raja Mahal",
     duration: "1 Night / 2 Days",
     image: orchha,
-    price: 34343,
+    price: 4000,
     location: "Orchha, Madhya Pradesh",
     stayPlan: "1N Orchha",
+
+    pricing: {
+      perPerson: [
+        { people: 4, price: 5000 },
+        { people: 5, price: 4500 },
+        { people: 6, price: 4300 },
+      ],
+
+      group: 4000,
+    },
 
     description: "Royal palaces and timeless Bundela architecture",
 
@@ -518,9 +568,19 @@ export const heritageData = [
     name: "Buddhist Monuments at Sanchi",
     duration: "1 Night / 2 Days",
     image: sanchi,
-    price: 346457,
+    price: 3500,
     location: "Sanchi, Madhya Pradesh",
     stayPlan: "1N Sanchi / Bhopal",
+    
+    pricing: {
+      perPerson: [
+        { people: 4, price: 4500 },
+        { people: 5, price: 4000 },
+        { people: 6, price: 3700 },
+      ],
+
+      group: 3500,
+    },
 
     description: "Ancient stupas and remarkable Buddhist heritage",
 

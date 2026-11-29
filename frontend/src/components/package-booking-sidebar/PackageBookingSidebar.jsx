@@ -1,39 +1,59 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import "./PackageBookingSidebar.scss";
 
 function PackageBookingSidebar({ packageData }) {
   const navigate = useNavigate();
-  const [selectedOption, setSelectedOption] = useState("1");
-  const [customTravelers, setCustomTravelers] = useState("8");
 
-  if (!packageData) return null;
+  const [selectedOption, setSelectedOption] = useState(() =>
+    String(packageData?.pricing?.perPerson?.[0]?.people ?? "group")
+  );
+
+  const [customTravelers, setCustomTravelers] = useState("7");
 
   const pricing = packageData?.pricing || {};
 
+  // Package change hone par first pricing option select hoga
+  useEffect(() => {
+    const firstOption = packageData?.pricing?.perPerson?.[0];
+
+    if (firstOption) {
+      setSelectedOption(String(firstOption.people));
+    } else if (packageData?.pricing?.group !== undefined) {
+      setSelectedOption("group");
+    }
+
+    setCustomTravelers("7");
+  }, [packageData]);
+
+  if (!packageData) return null;
+
+  // Selected option ki per-person price
   const currentPrice =
     selectedOption === "group"
       ? Number(pricing.group || 0)
       : Number(
           pricing.perPerson?.find(
             (item) => item.people === Number(selectedOption)
-          )?.price ?? packageData?.price ?? 0
+          )?.price ?? packageData.price ?? 0
         );
 
+  // Total travelers
   const travelerCount =
     selectedOption === "group"
-      ? Math.min(10, Math.max(4, Number(customTravelers) || 4))
+      ? Math.max(7, Number(customTravelers) || 7)
       : Number(selectedOption);
 
+  // Total package amount
   const totalAmount = currentPrice * travelerCount;
 
   const selectedLabel =
     selectedOption === "group"
       ? `Group (${travelerCount} Travelers)`
       : `${selectedOption} ${
-        travelerCount === 1 ? "Person" : "Persons"
-      }`;
+          travelerCount === 1 ? "Person" : "Persons"
+        }`;
 
   const formatPrice = (price) =>
     Number(price || 0).toLocaleString("en-IN");
@@ -155,7 +175,7 @@ function PackageBookingSidebar({ packageData }) {
             </select>
 
             {/* Additional Travelers Field */}
-            {(selectedOption === "group") && (
+            {selectedOption === "group" && (
               <div className="package-sidebar__custom-travelers">
                 <label htmlFor="custom-travelers">
                   Number of Travelers
@@ -164,11 +184,22 @@ function PackageBookingSidebar({ packageData }) {
                 <input
                   id="custom-travelers"
                   type="number"
-                  min="1"
+                  min="7"
                   step="1"
                   value={customTravelers}
-                  onChange={(e) => setCustomTravelers(e.target.value)}
-                  placeholder="Enter travelers"
+                  onChange={(e) => {
+                    const value = e.target.value;
+
+                    if (value === "" || Number(value) >= 7) {
+                      setCustomTravelers(value);
+                    }
+                  }}
+                  onBlur={() => {
+                    if (Number(customTravelers) < 7 || !customTravelers) {
+                      setCustomTravelers("7");
+                    }
+                  }}
+                  placeholder="Minimum 7 travelers"
                 />
               </div>
             )}
@@ -317,9 +348,8 @@ function PackageBookingSidebar({ packageData }) {
         </div>
 
         {/* Additional Travelers Field */}
-        {(selectedOption === "group") && (
+        {selectedOption === "group" && (
           <div className="package-sidebar__mobile-custom-travelers">
-
             <label htmlFor="mobile-custom-travelers">
               Number of Travelers
             </label>
@@ -327,12 +357,23 @@ function PackageBookingSidebar({ packageData }) {
             <input
               id="mobile-custom-travelers"
               type="number"
+              min="7"
               step="1"
               value={customTravelers}
-              onChange={(e) => setCustomTravelers(e.target.value)}
-              placeholder="Enter travelers"
-            />
+              onChange={(e) => {
+                const value = e.target.value;
 
+                if (value === "" || Number(value) >= 7) {
+                  setCustomTravelers(value);
+                }
+              }}
+              onBlur={() => {
+                if (!customTravelers || Number(customTravelers) < 7) {
+                  setCustomTravelers("7");
+                }
+              }}
+              placeholder="Minimum 7 travelers"
+            />
           </div>
         )}
 

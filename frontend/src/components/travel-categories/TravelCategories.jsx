@@ -56,12 +56,12 @@ const categories = [
     images: helpUs,
     path: "/about-us",
   },
-  // {
-  //   id: 8,
-  //   title: "Adventure",
-  //   images: adventure,
-  //   path: "/adventure",
-  // },
+  {
+    id: 8,
+    title: "Adventure",
+    images: adventure,
+    path: "/holidays",
+  },
 ];
 
 function TravelCategories() {
