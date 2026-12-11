@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import ScrollToTop from "./components/scroll-to-top/ScrollToTop";
+import { Helmet } from "react-helmet-async";
 
 import Navbar from "./components/navbar/Navbar";
 import TravelServices from "./components/travel-services/TravelServices";
@@ -32,9 +33,18 @@ import "./styles/_global.scss";
 function Home() {
   return (
     <>
+      <Helmet>
+        {/* <title>Ghumna Firna | Explore India & Book Holidays</title> */}
+        <meta
+          name="description"
+          content="Explore affordable holiday packages and discover beautiful destinations across India with Ghumna Firna."
+        />
+      </Helmet>
       <div className="app-layout">
         <Navbar />
-
+        <h1 className="visually-hidden">
+          Explore India with Ghumna Firna – Your Travel Partner
+        </h1>
       <main className="app-content">
         <TravelServices />
         <HeroBanner />
